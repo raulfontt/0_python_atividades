@@ -14,12 +14,14 @@ radar = input("Você está com o Radar do Dragão? (sim/nao): ")
 esferas_faltantes = 7 - esferas_encontradas
 
 # Cálculo do gasto de ki
+#n = n*(n+1)/2
 gasto_ki = (esferas_faltantes * (esferas_faltantes + 1)) / 2 * 1000
+
 
 # Redução do gasto com o Radar do Dragão
 if radar == "sim":
     gasto_ki = gasto_ki / 2
-
+print(f"Gasto de ki para encontrar todas as esferas faltantes: {gasto_ki}")
 # Verifica se o guerreiro tem ki suficiente
 if ki >= gasto_ki:
     ki -= gasto_ki
@@ -32,8 +34,11 @@ if esferas_encontradas == 7:
     print("Shenlong foi invocado!")
 elif esferas_encontradas >= 4 and esferas_encontradas < 7:
     print("A busca continua!")
-else:
+elif esferas_encontradas < 4 and esferas_encontradas > 0:
     print("Você perdeu as esferas e precisa recomeçar.")
+    esferas_encontradas = 0
+else:
+    print("Você não encontrou nenhuma esfera.")
 
 # Verifica o ki restante
 if ki != 0:
