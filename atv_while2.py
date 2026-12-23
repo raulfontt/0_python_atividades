@@ -1,10 +1,10 @@
 import random
 
 numero_usuario = 0
-maximo = int(input("Digite até qual número voce quer jogar?"))
+maximo = int(input("Digite até qual número voce quer jogar? "))
 numero_secreto = random.randint(1, maximo)
 
-qtde_chance = int(input("Quantas chances voce quer ter para tentar acertar?"))
+qtde_chance = int(input("Quantas chances voce quer ter para tentar acertar? "))
 
 while (numero_secreto != numero_usuario) and qtde_chance > 0:
     numero_usuario = int(input("Digite um novo número: "))
